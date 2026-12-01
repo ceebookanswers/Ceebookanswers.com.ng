@@ -4,7 +4,7 @@
 // After editing, commit this file on GitHub.
 
 var routes = {
-  "1234": "questions-1.html"
+  "1234": "questions-1.html",
   // "password2": "questions-2.html",
   // "password3": "questions-3.html"
 };
