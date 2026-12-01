@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Past Questions 1 - PastQuestionsHub</title>
+<meta name="robots" content="noindex, nofollow">
+<script src="passwords.js"></script>
+<script>
+  // Access check: students must enter this page's password on the homepage first.
+  (function () {
+    var file = window.location.pathname.split("/").pop().toLowerCase();
+    var list = [];
+    try { list = JSON.parse(sessionStorage.getItem("pq_unlocked") || "[]"); } catch (e) {}
+    var ok = list.some(function (p) { return p.split("/").pop().toLowerCase() === file; });
+    if (!ok) window.location.replace("index.html");
+  })();
+</script>
+<style>
+  :root { --brand:#e91e8c; --banner:#343a45; --panel:#dddddd; --card:#f1f1f1; --text:#111; --blue:#0000cc; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#fff; color:var(--text); font-family:"Times New Roman",Times,serif; font-size:20px; line-height:1.4; }
+  .banner { background:var(--banner); padding:22px 12px; text-align:center; }
+  .banner h1 { margin:0; font-family:Arial,Helvetica,sans-serif; font-size:26px; letter-spacing:2px; color:var(--brand); text-transform:uppercase; }
+  .wrap { padding:8px; }
+  .panel { background:var(--panel); padding:14px 16px; margin-bottom:12px; border:1px solid #cfcfcf; }
+  .nav a { color:var(--brand); font-weight:bold; text-decoration:none; text-transform:uppercase; }
+  h2 { margin:0 0 4px; color:var(--blue); }
+  .meta { margin:0; color:#444; }
+
+  .q { background:var(--card); border-radius:10px; padding:14px 16px; margin:0 0 12px; }
+  .q p { margin:0 0 8px; }
+  .opts { list-style:none; padding:0; margin:0 0 8px; }
+  .opts li { padding:2px 0; }
+  .ans { color:#0a7a2f; }
+  .exp { color:#222; }
+  .marks { color:#555; margin-bottom:0 !important; }
+</style>
+</head>
+<body style="display:none">
+
+<script>document.body.style.display = "block";</script>
+
+<div class="banner"><h1>PastQuestionsHub</h1></div>
+
+<div class="wrap">
+
+  <div class="panel nav"><a href="index.html">&#8592; Back to homepage</a></div>
+
+  <!-- CHANGE THE TITLE AND DETAILS BELOW -->
+  <div class="panel">
+    <h2>Subject Name - Exam Name</h2>
+    <p class="meta">Year / Paper / Topic</p>
+  </div>
+
+  <!-- ============================================================
+       TYPE YOUR QUESTIONS BELOW THIS LINE.
+       Copy one <div class="q"> ... </div> block for each question.
+       Delete the sample question when you add your own.
+       ============================================================ -->
+
+  <div class="q">
+    <p><b>1.</b> SAMPLE: Which gas makes up most of Earth's atmosphere?</p>
+    <ul class="opts">
+      <li>A. Oxygen</li>
+      <li>B. Nitrogen</li>
+      <li>C. Carbon dioxide</li>
+      <li>D. Argon</li>
+    </ul>
+    <p class="ans"><b>Answer:</b> B</p>
+    <p class="exp"><b>Explanation:</b> Nitrogen makes up about 78% of the atmosphere.</p>
+    <p class="marks"><b>Marks:</b> 1</p>
+  </div>
+
+  <!-- ============================================================
+       TYPE YOUR QUESTIONS ABOVE THIS LINE.
+       ============================================================ -->
+
+</div>
+</body>
+</html>
