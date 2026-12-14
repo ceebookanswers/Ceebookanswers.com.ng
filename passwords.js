@@ -5,6 +5,7 @@
 
 var routes = {
   "1234": "copy.html",
+  "4444": "connect.html",
   // "password2": "questions-2.html",
   // "password3": "questions-3.html"
 };
